@@ -1,0 +1,18 @@
+Nome del caso d’Uso: Effettua Ordine
+Portata: Sistema EASYSHOP
+Livello: Obiettivo Utente
+Attore Primario: Utente
+Parti interessate e interessi: L’utente vuole poter effettuare un ordine
+Pre-condizioni: l'utente deve essere registrato ed aver effettuato il login
+Post-condizioni: l'utente deve pagare
+Scenario Principale di Successo:
+1. il caso inizia quando l'utente cerca i prodotti nel catalogo
+2. ne specifica la quantità
+3. effettua il checkout
+4. sceglie il metodo di pagamento
+5. paga
+6. riceve la fattura e ricevuta del pagamento
+
+Extension Points:-
+Requisiti Speciali: -
+Frequenza di ripetizione: Potrebbe essere quasi ininterrotta
